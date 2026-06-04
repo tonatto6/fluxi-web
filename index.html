@@ -1,0 +1,1990 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fluxi | Automatización de procesos para PYMEs — Argentina</title>
+    <meta
+      name="description"
+      content="Automatizamos los procesos repetitivos de tu empresa: WhatsApp, pedidos, administración y más. Sin código. Equipo argentino. Consultá gratis."
+    />
+    <meta
+      name="keywords"
+      content="automatización de procesos Argentina, automatizar tareas repetitivas pymes, bot WhatsApp empresas Argentina, automatización no-code, integración de sistemas pymes, automatizar pedidos MercadoLibre, herramientas automatización Argentina, reducir tareas manuales empresa"
+    />
+    <meta name="author" content="Fluxi" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://fluxi.ar/" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://fluxi.ar/" />
+    <meta
+      property="og:title"
+      content="Fluxi | Automatización de procesos para PYMEs — Argentina"
+    />
+    <meta
+      property="og:description"
+      content="Automatizamos los procesos repetitivos de tu empresa: WhatsApp, pedidos, administración y más. Sin código. Equipo argentino. Consultá gratis."
+    />
+    <meta property="og:image" content="https://fluxi.ar/og-image.png" />
+    <meta property="og:locale" content="es_AR" />
+    <!-- Twitter/X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@fluxi_ar" />
+    <meta
+      name="twitter:title"
+      content="Fluxi | Automatización de procesos para PYMEs — Argentina"
+    />
+    <meta
+      name="twitter:description"
+      content="Automatizamos los procesos repetitivos de tu empresa: WhatsApp, pedidos, administración y más. Sin código. Equipo argentino."
+    />
+    <meta name="twitter:image" content="https://fluxi.ar/og-image.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --bg: #0f1612;
+        --bg2: #141f1a;
+        --bg3: #1a2820;
+        --surface: #1d2b23;
+        --border: rgba(29, 158, 117, 0.12);
+        --border-hover: rgba(29, 158, 117, 0.28);
+        --text: #e8f2ee;
+        --text-muted: #7a9e8e;
+        --text-dim: #3d6054;
+        --teal: #1d9e75;
+        --teal-light: #5dcaa5;
+        --teal-pale: #9fe1cb;
+        --teal-glow: rgba(29, 158, 117, 0.15);
+        --teal-glow-s: rgba(29, 158, 117, 0.25);
+        --white: #e8f2ee;
+        --font-display: "Syne", sans-serif;
+        --font-body: "DM Sans", sans-serif;
+        --radius: 12px;
+        --radius-lg: 20px;
+        --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: var(--font-body);
+        font-size: 16px;
+        line-height: 1.65;
+        overflow-x: hidden;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+        pointer-events: none;
+        z-index: 0;
+        opacity: 0.5;
+      }
+
+      /* NAV */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1.25rem 5%;
+        background: rgba(15, 22, 18, 0.88);
+        backdrop-filter: blur(20px);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+      .nav-logo svg {
+        height: 34px;
+        width: auto;
+      }
+      .nav-logo-text {
+        font-family: var(--font-display);
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--white);
+        letter-spacing: -0.02em;
+      }
+      .nav-logo-text span {
+        color: var(--teal-light);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 2.5rem;
+        list-style: none;
+      }
+      .nav-links a {
+        color: var(--text-muted);
+        text-decoration: none;
+        font-size: 0.88rem;
+        font-weight: 400;
+        letter-spacing: 0.03em;
+        transition: color var(--transition);
+      }
+      .nav-links a:hover {
+        color: var(--white);
+      }
+
+      .nav-cta {
+        background: var(--teal);
+        color: #031a10 !important;
+        padding: 0.55rem 1.3rem;
+        border-radius: 8px;
+        font-weight: 500 !important;
+        transition:
+          background var(--transition),
+          transform var(--transition) !important;
+        text-decoration: none;
+      }
+      .nav-cta:hover {
+        background: var(--teal-light) !important;
+        color: #031a10 !important;
+        transform: translateY(-1px);
+      }
+
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        background: none;
+        border: none;
+        padding: 4px;
+      }
+      .hamburger span {
+        display: block;
+        width: 22px;
+        height: 2px;
+        background: var(--text);
+        border-radius: 2px;
+        transition: var(--transition);
+      }
+
+      /* HERO */
+      .hero {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0;
+        padding: 8rem 5% 5rem;
+        text-align: center;
+        overflow: hidden;
+      }
+
+      .hero-glow {
+        position: absolute;
+        top: 20%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 700px;
+        height: 450px;
+        background: radial-gradient(
+          ellipse,
+          rgba(29, 158, 117, 0.18) 0%,
+          transparent 70%
+        );
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      .hero-grid {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(29, 158, 117, 0.04) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(29, 158, 117, 0.04) 1px, transparent 1px);
+        background-size: 60px 60px;
+        mask-image: radial-gradient(
+          ellipse 80% 60% at 50% 30%,
+          black 0%,
+          transparent 80%
+        );
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 1;
+        max-width: 840px;
+        width: 100%;
+        animation: fadeUp 0.9s ease both;
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(28px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--teal-glow);
+        border: 1px solid rgba(29, 158, 117, 0.3);
+        color: var(--teal-light);
+        font-size: 0.78rem;
+        font-weight: 500;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        padding: 0.4rem 1rem;
+        border-radius: 100px;
+        margin-bottom: 2rem;
+      }
+      .hero-badge .dot {
+        width: 6px;
+        height: 6px;
+        background: var(--teal-light);
+        border-radius: 50%;
+        animation: pulse 2s ease infinite;
+      }
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 0.5;
+          transform: scale(0.8);
+        }
+      }
+
+      .hero h1 {
+        font-family: var(--font-display);
+        font-size: clamp(40px, 6.5vw, 76px);
+        font-weight: 800;
+        line-height: 1.06;
+        color: var(--white);
+        letter-spacing: -0.03em;
+        margin-bottom: 1.5rem;
+      }
+      .hero h1 em {
+        font-style: normal;
+        color: var(--teal-light);
+      }
+
+      .hero p {
+        font-size: clamp(16px, 2vw, 19px);
+        font-weight: 300;
+        color: var(--text-muted);
+        max-width: 560px;
+        margin: 0 auto 2.5rem;
+        line-height: 1.7;
+      }
+
+      .hero-actions {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .btn-primary {
+        background: var(--teal);
+        color: #031a10;
+        font-family: var(--font-body);
+        font-weight: 500;
+        font-size: 15px;
+        padding: 13px 30px;
+        border-radius: 100px;
+        border: none;
+        cursor: pointer;
+        transition:
+          background var(--transition),
+          transform var(--transition),
+          box-shadow var(--transition);
+        text-decoration: none;
+        display: inline-block;
+      }
+      .btn-primary:hover {
+        background: var(--teal-light);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 28px rgba(29, 158, 117, 0.3);
+      }
+
+      .btn-ghost {
+        background: transparent;
+        color: var(--text-muted);
+        font-family: var(--font-body);
+        font-weight: 400;
+        font-size: 15px;
+        padding: 13px 30px;
+        border-radius: 100px;
+        border: 1px solid var(--border-hover);
+        cursor: pointer;
+        transition:
+          border-color var(--transition),
+          color var(--transition),
+          transform var(--transition);
+        text-decoration: none;
+        display: inline-block;
+      }
+      .btn-ghost:hover {
+        border-color: var(--teal);
+        color: var(--teal-light);
+        transform: translateY(-2px);
+      }
+
+      /* FLOW VISUAL */
+      .hero-visual {
+        margin-top: 5rem;
+        position: relative;
+        z-index: 1;
+        animation: fadeUp 0.9s 0.3s ease both;
+      }
+
+      .flow-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        padding: 36px 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0;
+        max-width: 860px;
+        margin: 0 auto;
+      }
+
+      .flow-step {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        flex: 1;
+        min-width: 110px;
+      }
+      .flow-icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 13px;
+        background: var(--teal-glow);
+        border: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+      }
+      .flow-step span {
+        font-size: 12px;
+        font-weight: 400;
+        color: var(--text-muted);
+        text-align: center;
+      }
+
+      .flow-arrow {
+        flex: 0 0 auto;
+        padding: 0 6px;
+        margin-bottom: 26px;
+      }
+      .flow-arrow svg {
+        display: block;
+      }
+
+      /* LOGOS BAND */
+      .logos-band {
+        padding: 24px 5%;
+        background: var(--bg2);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+        text-align: center;
+      }
+      .logos-band p {
+        font-size: 12px;
+        color: var(--text-dim);
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        margin-bottom: 18px;
+      }
+      .logos-row {
+        display: flex;
+        gap: 40px;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .logo-chip {
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: 14px;
+        color: var(--text-dim);
+        letter-spacing: -0.02em;
+      }
+
+      /* CONTAINER */
+      .container {
+        max-width: 1140px;
+        margin: 0 auto;
+        padding: 0 5%;
+      }
+
+      /* DIVIDER */
+      .divider {
+        border: none;
+        border-top: 1px solid var(--border);
+      }
+
+      /* SECTION LABELS */
+      .section-label {
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--teal);
+        margin-bottom: 0.75rem;
+      }
+      .section-title {
+        font-family: var(--font-display);
+        font-size: clamp(26px, 3.5vw, 42px);
+        font-weight: 700;
+        line-height: 1.15;
+        color: var(--white);
+        letter-spacing: -0.02em;
+        margin-bottom: 1rem;
+      }
+
+      /* SERVICES */
+      #servicios {
+        padding: 6rem 0;
+      }
+
+      .services-intro {
+        max-width: 600px;
+        margin-bottom: 4rem;
+      }
+      .services-intro p {
+        color: var(--text-muted);
+        font-weight: 300;
+        line-height: 1.7;
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1px;
+        background: var(--border);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+      }
+
+      .service-card {
+        background: var(--bg2);
+        padding: 2.5rem 2rem;
+        transition: background var(--transition);
+        position: relative;
+      }
+      .service-card:hover {
+        background: var(--bg3);
+      }
+
+      .service-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        background: var(--teal-glow);
+        border: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        margin-bottom: 1.25rem;
+        transition: border-color var(--transition);
+      }
+      .service-card:hover .service-icon {
+        border-color: var(--border-hover);
+      }
+
+      .service-card h3 {
+        font-family: var(--font-display);
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: var(--white);
+        margin-bottom: 0.6rem;
+      }
+      .service-card p {
+        font-size: 0.88rem;
+        color: var(--text-muted);
+        font-weight: 300;
+        line-height: 1.65;
+      }
+
+      .service-tag {
+        display: inline-block;
+        margin-top: 1rem;
+        font-size: 0.72rem;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        color: var(--teal);
+        background: var(--teal-glow);
+        border: 1px solid rgba(29, 158, 117, 0.2);
+        padding: 3px 10px;
+        border-radius: 100px;
+      }
+
+      /* HOW IT WORKS */
+      #como {
+        padding: 6rem 0;
+      }
+
+      .steps-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1px;
+        background: var(--border);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        margin-top: 3rem;
+      }
+
+      .step-item {
+        background: var(--bg2);
+        padding: 2.5rem 2rem;
+        transition: background var(--transition);
+      }
+      .step-item:hover {
+        background: var(--bg3);
+      }
+
+      .step-num {
+        font-family: var(--font-display);
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: var(--teal);
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        margin-bottom: 1rem;
+      }
+      .step-item h3 {
+        font-family: var(--font-display);
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--white);
+        margin-bottom: 0.5rem;
+      }
+      .step-item p {
+        font-size: 0.88rem;
+        color: var(--text-muted);
+        font-weight: 300;
+        line-height: 1.6;
+      }
+
+      /* WHY */
+      #por-que {
+        padding: 6rem 0;
+      }
+
+      .why-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+        align-items: start;
+      }
+
+      .why-list {
+        list-style: none;
+        margin-top: 2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      .why-item {
+        display: flex;
+        gap: 1rem;
+        align-items: flex-start;
+        background: var(--bg2);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.25rem 1.5rem;
+        transition:
+          border-color var(--transition),
+          background var(--transition);
+      }
+      .why-item:hover {
+        border-color: var(--border-hover);
+        background: var(--bg3);
+      }
+
+      .why-item-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 9px;
+        flex-shrink: 0;
+        background: var(--teal-glow);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+      }
+      .why-item h4 {
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: var(--white);
+        margin-bottom: 3px;
+      }
+      .why-item p {
+        font-size: 0.82rem;
+        color: var(--text-muted);
+        font-weight: 300;
+        line-height: 1.5;
+      }
+
+      .why-visual {
+        padding-top: 0.5rem;
+      }
+      .why-visual-title {
+        font-family: var(--font-display);
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: var(--white);
+        margin-bottom: 1.5rem;
+      }
+
+      .bar-label {
+        font-size: 0.78rem;
+        color: var(--text-muted);
+        margin-bottom: 0.5rem;
+      }
+      .bar-wrap {
+        height: 8px;
+        background: var(--bg3);
+        border-radius: 100px;
+        overflow: hidden;
+      }
+      .bar-fill {
+        height: 100%;
+        border-radius: 100px;
+        width: 0;
+        transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      .bar-fill.teal {
+        background: var(--teal);
+      }
+      .bar-fill.dim {
+        background: var(--text-dim);
+      }
+      .bar-pct {
+        font-size: 0.75rem;
+        text-align: right;
+        margin-top: 4px;
+      }
+      .bar-pct.good {
+        color: var(--teal);
+      }
+      .bar-pct.bad {
+        color: var(--text-dim);
+      }
+
+      .bar-legend {
+        display: flex;
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+        font-size: 0.78rem;
+        color: var(--text-muted);
+      }
+      .bar-legend em {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        margin-right: 6px;
+        font-style: normal;
+      }
+      .dot-teal {
+        background: var(--teal);
+      }
+      .dot-gray {
+        background: var(--text-dim);
+      }
+
+      /* CONTACT */
+      #contacto {
+        padding: 6rem 0;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 5rem;
+        align-items: start;
+      }
+
+      .contact-links {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        margin-top: 2rem;
+      }
+
+      .contact-link {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        background: var(--bg2);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1rem 1.25rem;
+        text-decoration: none;
+        color: inherit;
+        transition:
+          border-color var(--transition),
+          background var(--transition),
+          transform var(--transition);
+      }
+      .contact-link:hover {
+        border-color: var(--border-hover);
+        background: var(--bg3);
+        transform: translateX(4px);
+      }
+
+      .contact-link-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        flex-shrink: 0;
+        background: var(--teal-glow);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+      }
+      .contact-link-info {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      .clabel {
+        font-size: 0.72rem;
+        color: var(--text-dim);
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+      .cval {
+        font-size: 0.92rem;
+        color: var(--text);
+        font-weight: 400;
+      }
+
+      .social-links {
+        display: flex;
+        gap: 10px;
+        margin-top: 1.5rem;
+        flex-wrap: wrap;
+      }
+      .social-pill {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--bg2);
+        border: 1px solid var(--border);
+        border-radius: 100px;
+        padding: 8px 16px;
+        text-decoration: none;
+        color: var(--text-muted);
+        font-size: 0.82rem;
+        transition:
+          border-color var(--transition),
+          color var(--transition),
+          background var(--transition);
+      }
+      .social-pill:hover {
+        border-color: var(--teal);
+        color: var(--teal-light);
+        background: var(--teal-glow);
+      }
+      .social-pill svg {
+        width: 15px;
+        height: 15px;
+        fill: currentColor;
+        flex-shrink: 0;
+      }
+
+      /* FORM */
+      .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+      }
+      .form-group label {
+        font-size: 0.78rem;
+        color: var(--text-muted);
+        font-weight: 500;
+        letter-spacing: 0.04em;
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        background: var(--bg2);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 0.75rem 1rem;
+        color: var(--text);
+        font-family: var(--font-body);
+        font-size: 0.92rem;
+        transition:
+          border-color var(--transition),
+          background var(--transition);
+        outline: none;
+      }
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        border-color: var(--teal);
+        background: var(--bg3);
+      }
+      .form-group input::placeholder,
+      .form-group textarea::placeholder {
+        color: var(--text-dim);
+      }
+      .form-group select option {
+        background: var(--bg2);
+        color: var(--text);
+      }
+      .form-group textarea {
+        resize: vertical;
+        min-height: 110px;
+      }
+
+      .form-submit {
+        background: var(--teal);
+        color: #031a10;
+        font-family: var(--font-body);
+        font-weight: 500;
+        font-size: 15px;
+        padding: 14px 28px;
+        border-radius: 100px;
+        border: none;
+        cursor: pointer;
+        transition:
+          background var(--transition),
+          transform var(--transition),
+          box-shadow var(--transition);
+        align-self: flex-start;
+      }
+      .form-submit:hover {
+        background: var(--teal-light);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 28px rgba(29, 158, 117, 0.3);
+      }
+
+      .form-success {
+        display: none;
+        background: var(--teal-glow);
+        border: 1px solid rgba(29, 158, 117, 0.3);
+        border-radius: var(--radius);
+        padding: 1.5rem;
+        color: var(--teal-light);
+        font-size: 0.95rem;
+        font-weight: 400;
+      }
+
+      /* FOOTER */
+      footer {
+        background: var(--bg2);
+        border-top: 1px solid var(--border);
+        padding: 2.5rem 5%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+      }
+
+      .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+      }
+      .footer-logo svg {
+        height: 26px;
+      }
+      .footer-logo-text {
+        font-family: var(--font-display);
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--white);
+      }
+      .footer-logo-text span {
+        color: var(--teal-light);
+      }
+
+      footer p {
+        font-size: 0.8rem;
+        color: var(--text-dim);
+      }
+
+      .footer-links {
+        display: flex;
+        gap: 1.5rem;
+        list-style: none;
+        flex-wrap: wrap;
+      }
+      .footer-links a {
+        font-size: 0.82rem;
+        color: var(--text-muted);
+        text-decoration: none;
+        transition: color var(--transition);
+      }
+      .footer-links a:hover {
+        color: var(--teal-light);
+      }
+
+      /* REVEAL */
+      .reveal {
+        opacity: 0;
+        transform: translateY(24px);
+        transition:
+          opacity 0.65s ease,
+          transform 0.65s ease;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* MOBILE */
+      @media (max-width: 768px) {
+        /* Nav */
+        .nav-links {
+          display: none;
+        }
+        .hamburger {
+          display: flex;
+        }
+
+        /* Hero — stack vertically, cap font sizes */
+        .hero {
+          flex-direction: column;
+          padding: 6rem 5% 4rem;
+          min-height: auto;
+          align-items: stretch;
+          text-align: center;
+        }
+        .hero-content {
+          max-width: 100%;
+        }
+        .hero h1 {
+          font-size: clamp(32px, 9vw, 48px);
+          letter-spacing: -0.02em;
+          word-break: break-word;
+        }
+        .hero p {
+          font-size: 15px;
+          margin-bottom: 2rem;
+        }
+        .hero-badge {
+          font-size: 0.7rem;
+          padding: 0.35rem 0.85rem;
+        }
+        .hero-actions {
+          flex-direction: column;
+          align-items: center;
+        }
+        .btn-primary,
+        .btn-ghost {
+          width: 100%;
+          max-width: 280px;
+          text-align: center;
+        }
+
+        /* Flow card — 2×2 grid on mobile */
+        .hero-visual {
+          margin-top: 3rem;
+        }
+        .flow-card {
+          padding: 24px 16px;
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 16px;
+          align-items: start;
+        }
+        .flow-arrow {
+          display: none;
+        }
+        .flow-step {
+          min-width: 0;
+          flex: none;
+        }
+
+        /* Sections */
+        #servicios,
+        #como,
+        #por-que,
+        #contacto {
+          padding: 4rem 0;
+        }
+        .services-grid {
+          grid-template-columns: 1fr;
+        }
+        .steps-grid {
+          grid-template-columns: 1fr;
+        }
+        .why-grid {
+          grid-template-columns: 1fr;
+          gap: 3rem;
+        }
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 3rem;
+        }
+        .form-row {
+          grid-template-columns: 1fr;
+        }
+
+        /* Logos band */
+        .logos-row {
+          gap: 20px;
+        }
+        .logo-chip {
+          font-size: 12px;
+        }
+
+        /* Footer */
+        footer {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 1rem;
+        }
+        .footer-links {
+          gap: 1rem;
+        }
+      }
+
+      @media (max-width: 420px) {
+        .hero h1 {
+          font-size: 30px;
+        }
+        .flow-card {
+          grid-template-columns: 1fr 1fr;
+          gap: 12px;
+          padding: 20px 14px;
+        }
+        .flow-icon {
+          width: 42px;
+          height: 42px;
+          font-size: 17px;
+        }
+        .flow-step span {
+          font-size: 11px;
+        }
+      }
+
+      /* WHATSAPP FLOAT */
+      .wa-float {
+        position: fixed;
+        bottom: 28px;
+        right: 28px;
+        z-index: 200;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background: #25d366;
+        color: white;
+        padding: 12px 20px 12px 14px;
+        border-radius: 100px;
+        text-decoration: none;
+        font-family: var(--font-body);
+        font-size: 14px;
+        font-weight: 500;
+        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+      }
+      .wa-float:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 28px rgba(37, 211, 102, 0.5);
+      }
+      .wa-float svg {
+        width: 20px;
+        height: 20px;
+        fill: white;
+        flex-shrink: 0;
+      }
+      @media (max-width: 480px) {
+        .wa-float {
+          bottom: 20px;
+          right: 16px;
+          padding: 12px;
+          border-radius: 50%;
+        }
+        .wa-float span {
+          display: none;
+        }
+      }
+
+      /* USE CASES */
+      #casos {
+        padding: 6rem 0;
+        background: var(--bg2);
+      }
+      .casos-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 16px;
+        margin-top: 3rem;
+      }
+      .caso-card {
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        padding: 2rem 1.75rem;
+        transition:
+          border-color var(--transition),
+          transform var(--transition);
+      }
+      .caso-card:hover {
+        border-color: var(--border-hover);
+        transform: translateY(-3px);
+      }
+      .caso-problem {
+        font-size: 0.78rem;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--text-dim);
+        margin-bottom: 0.75rem;
+      }
+      .caso-card h3 {
+        font-family: var(--font-display);
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--white);
+        margin-bottom: 0.75rem;
+        line-height: 1.3;
+      }
+      .caso-arrow {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.82rem;
+        color: var(--teal-light);
+        margin: 0.75rem 0;
+      }
+      .caso-arrow::before {
+        content: "→";
+        font-size: 1rem;
+      }
+      .caso-result {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        font-weight: 300;
+        line-height: 1.6;
+      }
+      .caso-tag {
+        display: inline-block;
+        margin-top: 1rem;
+        font-size: 0.7rem;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        color: var(--teal);
+        background: var(--teal-glow);
+        border: 1px solid rgba(29, 158, 117, 0.2);
+        padding: 3px 10px;
+        border-radius: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <a class="nav-logo" href="#">
+        <svg viewBox="0 0 190 64" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="22" width="22" height="22" rx="7" fill="#1D9E75" />
+          <path
+            d="M30 33 Q42 33 42 23 Q42 13 52 13 L57 13"
+            fill="none"
+            stroke="#1D9E75"
+            stroke-width="4"
+            stroke-linecap="round"
+          />
+          <path
+            d="M30 33 Q42 33 42 43 Q42 51 52 51 L57 51"
+            fill="none"
+            stroke="#9FE1CB"
+            stroke-width="4"
+            stroke-linecap="round"
+          />
+          <circle cx="62" cy="13" r="5.5" fill="#1D9E75" />
+          <circle cx="62" cy="51" r="5.5" fill="#9FE1CB" />
+          <text
+            x="78"
+            y="40"
+            font-family="Syne,sans-serif"
+            font-size="26"
+            font-weight="700"
+            fill="#1D9E75"
+          >
+            fluxi
+          </text>
+        </svg>
+        <span class="nav-logo-text">flu<span>xi</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#como">Cómo funciona</a></li>
+        <li><a href="#por-que">Por qué Fluxi</a></li>
+        <li><a href="#contacto" class="nav-cta">Empezar ahora</a></li>
+      </ul>
+      <button class="hamburger" onclick="toggleMenu(this)">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span> Automatización Inteligente
+        </div>
+        <h1>Tus procesos en <em>piloto automático</em></h1>
+        <p>
+          Fluxi conecta tus sistemas, elimina tareas repetitivas y libera tiempo
+          para lo que realmente hace crecer tu negocio. Sin código, sin
+          complicaciones.
+        </p>
+        <div class="hero-actions">
+          <a href="#contacto" class="btn-primary">Consultá gratis</a>
+          <a href="#servicios" class="btn-ghost">Ver qué automatizamos</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="flow-card">
+          <div class="flow-step">
+            <div class="flow-icon">⚙️</div>
+            <span>Proceso manual</span>
+          </div>
+          <div class="flow-arrow">
+            <svg width="32" height="14" viewBox="0 0 32 14" fill="none">
+              <path
+                d="M0 7 H28 M22 1 L30 7 L22 13"
+                stroke="#3d6054"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-icon">🔗</div>
+            <span>Fluxi conecta</span>
+          </div>
+          <div class="flow-arrow">
+            <svg width="32" height="14" viewBox="0 0 32 14" fill="none">
+              <path
+                d="M0 7 H28 M22 1 L30 7 L22 13"
+                stroke="#3d6054"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-icon">⚡</div>
+            <span>Se ejecuta solo</span>
+          </div>
+          <div class="flow-arrow">
+            <svg width="32" height="14" viewBox="0 0 32 14" fill="none">
+              <path
+                d="M0 7 H28 M22 1 L30 7 L22 13"
+                stroke="#3d6054"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-icon">✅</div>
+            <span>Vos te enfocás</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTEGRATIONS BAND -->
+    <div class="logos-band">
+      <p>Se integra con las herramientas que ya usás</p>
+      <div class="logos-row">
+        <span class="logo-chip">WhatsApp</span>
+        <span class="logo-chip">MercadoLibre</span>
+        <span class="logo-chip">Google Sheets</span>
+        <span class="logo-chip">Shopify</span>
+        <span class="logo-chip">Slack</span>
+        <span class="logo-chip">Gmail</span>
+        <span class="logo-chip">Notion</span>
+      </div>
+    </div>
+
+    <!-- USE CASES -->
+    <section id="casos">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-label">Casos de uso</p>
+          <h2 class="section-title">
+            Si tu problema es este, Fluxi lo resuelve
+          </h2>
+        </div>
+        <div class="casos-grid">
+          <div class="caso-card reveal">
+            <p class="caso-problem">El problema</p>
+            <h3>Respondés los mismos mensajes de WhatsApp todo el día</h3>
+            <p class="caso-arrow">Fluxi automatiza</p>
+            <p class="caso-result">
+              Un bot responde consultas frecuentes, filtra leads y agenda
+              reuniones — sin que vos intervengas.
+            </p>
+            <span class="caso-tag">WhatsApp Business</span>
+          </div>
+          <div class="caso-card reveal">
+            <p class="caso-problem">El problema</p>
+            <h3>
+              Cada pedido requiere actualizaciones manuales en varias planillas
+            </h3>
+            <p class="caso-arrow">Fluxi automatiza</p>
+            <p class="caso-result">
+              El pedido entra y Fluxi actualiza stock, notifica al cliente y
+              registra en tu sistema automáticamente.
+            </p>
+            <span class="caso-tag">MercadoLibre · Sheets</span>
+          </div>
+          <div class="caso-card reveal">
+            <p class="caso-problem">El problema</p>
+            <h3>
+              Tu equipo pierde horas cargando datos entre sistemas que no se
+              hablan
+            </h3>
+            <p class="caso-arrow">Fluxi automatiza</p>
+            <p class="caso-result">
+              Conectamos tus herramientas para que los datos fluyan solos. Sin
+              copiar y pegar, sin errores humanos.
+            </p>
+            <span class="caso-tag">ERP · CRM · Drive</span>
+          </div>
+          <div class="caso-card reveal">
+            <p class="caso-problem">El problema</p>
+            <h3>
+              No sabés qué está pasando en tu negocio hasta que ya es tarde
+            </h3>
+            <p class="caso-arrow">Fluxi automatiza</p>
+            <p class="caso-result">
+              Recibís reportes automáticos con los indicadores clave de tu
+              operación, directo a tu email o WhatsApp.
+            </p>
+            <span class="caso-tag">Looker Studio · Gmail</span>
+          </div>
+          <div class="caso-card reveal">
+            <p class="caso-problem">El problema</p>
+            <h3>
+              El onboarding de nuevos empleados es un caos de emails y papeles
+            </h3>
+            <p class="caso-arrow">Fluxi automatiza</p>
+            <p class="caso-result">
+              Formularios, bienvenidas, accesos y documentación se envían solos
+              cuando ingresa un empleado nuevo.
+            </p>
+            <span class="caso-tag">Gmail · Drive · Notion</span>
+          </div>
+          <div class="caso-card reveal">
+            <p class="caso-problem">El problema</p>
+            <h3>Tus campañas de marketing son manuales y llegan tarde</h3>
+            <p class="caso-arrow">Fluxi automatiza</p>
+            <p class="caso-result">
+              Activamos emails y mensajes de WhatsApp según el comportamiento de
+              cada cliente, en el momento justo.
+            </p>
+            <span class="caso-tag">Mailchimp · WA Business</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- SERVICES -->
+    <section id="servicios">
+      <div class="container">
+        <div class="services-intro reveal">
+          <p class="section-label">Servicios</p>
+          <h2 class="section-title">
+            Automatizamos cualquier proceso de tu negocio
+          </h2>
+          <p>
+            No importa el rubro ni el tamaño de tu empresa. Si hay una tarea que
+            se repite, Fluxi la puede hacer por vos.
+          </p>
+        </div>
+        <div class="services-grid reveal">
+          <div class="service-card">
+            <div class="service-icon">💬</div>
+            <h3>Atención al cliente</h3>
+            <p>
+              Bots de WhatsApp e Instagram que responden consultas, derivan
+              casos complejos y mantienen el hilo de cada conversación — las 24
+              hs.
+            </p>
+            <span class="service-tag">WhatsApp · Instagram · Email</span>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🛒</div>
+            <h3>Gestión de ventas y pedidos</h3>
+            <p>
+              Desde la recepción del pedido hasta la notificación al cliente:
+              confirmación, factura, actualización de stock y seguimiento
+              automático.
+            </p>
+            <span class="service-tag">E-commerce · MercadoLibre · Shopify</span>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">📋</div>
+            <h3>Procesos administrativos</h3>
+            <p>
+              Cargado de datos, generación de reportes, seguimiento de pagos y
+              vencimientos. Lo que hoy hacés a mano, mañana lo hace Fluxi.
+            </p>
+            <span class="service-tag">Sheets · Drive · ERP</span>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🧑‍💼</div>
+            <h3>Recursos humanos</h3>
+            <p>
+              Filtrado automático de CVs, envío de respuestas a postulantes,
+              onboarding digital y gestión de ausencias sin papeles ni
+              planillas.
+            </p>
+            <span class="service-tag">LinkedIn · Email · Drive</span>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">📊</div>
+            <h3>Reportes y dashboards</h3>
+            <p>
+              Tableros actualizados en tiempo real con datos de todas tus áreas.
+              Tomá decisiones con información, no con suposiciones.
+            </p>
+            <span class="service-tag">Looker Studio · Sheets · Notion</span>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">📣</div>
+            <h3>Marketing y comunicación</h3>
+            <p>
+              Campañas de email y WhatsApp activadas por comportamiento del
+              cliente, seguimiento de leads y nurturing automático.
+            </p>
+            <span class="service-tag">Mailchimp · SendGrid · WA Business</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- HOW IT WORKS -->
+    <section id="como">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-label">Cómo funciona</p>
+          <h2 class="section-title">
+            Cuatro pasos para transformar tu operación
+          </h2>
+        </div>
+        <div class="steps-grid reveal">
+          <div class="step-item">
+            <p class="step-num">01</p>
+            <h3>Diagnóstico</h3>
+            <p>
+              Analizamos tus procesos actuales e identificamos qué tareas tienen
+              más impacto al automatizar.
+            </p>
+          </div>
+          <div class="step-item">
+            <p class="step-num">02</p>
+            <h3>Diseño del flujo</h3>
+            <p>
+              Diseñamos la automatización junto con vos. Definimos triggers,
+              condiciones y acciones. Sin sorpresas.
+            </p>
+          </div>
+          <div class="step-item">
+            <p class="step-num">03</p>
+            <h3>Implementación</h3>
+            <p>
+              Conectamos tus herramientas, probamos cada escenario y te
+              explicamos cómo funciona todo. Sin sorpresas.
+            </p>
+          </div>
+          <div class="step-item">
+            <p class="step-num">04</p>
+            <h3>Soporte continuo</h3>
+            <p>
+              Monitoreamos, ajustamos y escalamos tus flujos a medida que tu
+              negocio crece. Siempre disponibles.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- WHY FLUXI -->
+    <section id="por-que">
+      <div class="container">
+        <div class="why-grid">
+          <div>
+            <div class="reveal">
+              <p class="section-label">Por qué Fluxi</p>
+              <h2 class="section-title">Más tiempo para lo que importa</h2>
+            </div>
+            <ul class="why-list">
+              <li class="why-item reveal">
+                <div class="why-item-icon">🇦🇷</div>
+                <div>
+                  <h4>Equipo local</h4>
+                  <p>
+                    Estamos en Argentina. Hablamos tu idioma, entendemos tu
+                    contexto y respondemos en horario de trabajo.
+                  </p>
+                </div>
+              </li>
+              <li class="why-item reveal">
+                <div class="why-item-icon">🔧</div>
+                <div>
+                  <h4>A medida, no genérico</h4>
+                  <p>
+                    No vendemos plantillas. Cada automatización se diseña para
+                    tu negocio, tu equipo y tus herramientas.
+                  </p>
+                </div>
+              </li>
+              <!--<li class="why-item reveal">
+                <div class="why-item-icon">⚡</div>
+                <div>
+                  <h4>Implementación rápida</h4>
+                  <p>
+                    Primera automatización activa en menos de una semana. Sin
+                    proyectos eternos ni consultoras caras.
+                  </p>
+                </div>
+              </li>-->
+              <li class="why-item reveal">
+                <div class="why-item-icon">📈</div>
+                <div>
+                  <h4>Resultado medible</h4>
+                  <p>
+                    Cada flujo tiene métricas. Sabés exactamente cuánto tiempo
+                    ahorraste y cuántos errores evitaste.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="why-visual reveal">
+            <p class="why-visual-title">
+              Productividad: con vs. sin automatización
+            </p>
+
+            <p class="bar-label">Tiempo operativo recuperado — Con Fluxi</p>
+            <div class="bar-wrap">
+              <div class="bar-fill teal" data-width="85"></div>
+            </div>
+            <p class="bar-pct good">+85%</p>
+
+            <p class="bar-label" style="margin-top: 1.25rem">
+              Tiempo operativo recuperado — Sin automatización
+            </p>
+            <div class="bar-wrap">
+              <div class="bar-fill dim" data-width="18"></div>
+            </div>
+            <p class="bar-pct bad">base</p>
+
+            <p class="bar-label" style="margin-top: 1.5rem">
+              Errores operativos — Con Fluxi
+            </p>
+            <div class="bar-wrap">
+              <div class="bar-fill teal" data-width="15"></div>
+            </div>
+            <p class="bar-pct good">−60%</p>
+
+            <p class="bar-label" style="margin-top: 1.25rem">
+              Errores operativos — Proceso manual
+            </p>
+            <div class="bar-wrap">
+              <div class="bar-fill dim" data-width="72"></div>
+            </div>
+            <p class="bar-pct bad">base</p>
+
+            <div class="bar-legend">
+              <span><em class="dot-teal"></em>Con Fluxi</span>
+              <span><em class="dot-gray"></em>Sin automatización</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- CONTACT -->
+    <section id="contacto">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <div class="reveal">
+              <p class="section-label">Contacto</p>
+              <h2 class="section-title">¿Listo para automatizar tu negocio?</h2>
+              <p
+                style="
+                  color: var(--text-muted);
+                  font-weight: 300;
+                  line-height: 1.7;
+                  margin-bottom: 2rem;
+                "
+              >
+                Contanos sobre tu empresa y el proceso que querés resolver. Te
+                respondemos en menos de 24 horas con una propuesta concreta.
+              </p>
+            </div>
+
+            <div class="contact-links reveal">
+              <a
+                href="mailto:fluxi.automatization@gmail.com"
+                class="contact-link"
+              >
+                <div class="contact-link-icon">✉️</div>
+                <div class="contact-link-info">
+                  <span class="clabel">Email</span>
+                  <span class="cval">fluxi.automatization@gmail.com</span>
+                </div>
+                <span style="color: var(--text-dim); font-size: 0.8rem">→</span>
+              </a>
+              <a
+                href="https://wa.me/5491100000000"
+                target="_blank"
+                rel="noopener"
+                class="contact-link"
+              >
+                <div class="contact-link-icon">💬</div>
+                <div class="contact-link-info">
+                  <span class="clabel">WhatsApp</span>
+                  <span class="cval">Escribinos ahora</span>
+                </div>
+                <span style="color: var(--text-dim); font-size: 0.8rem">→</span>
+              </a>
+            </div>
+
+            <div class="social-links reveal" style="margin-top: 1.5rem">
+              <!-- Instagram -->
+              <a
+                href="https://instagram.com/fluxi.ar"
+                target="_blank"
+                rel="noopener"
+                class="social-pill"
+              >
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                  />
+                </svg>
+                @fluxiteam
+              </a>
+              <!-- LinkedIn -->
+              <a
+                href="https://linkedin.com/company/fluxi-ar"
+                target="_blank"
+                rel="noopener"
+                class="social-pill"
+              >
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                  />
+                </svg>
+                LinkedIn
+              </a>
+              <!-- X / Twitter -->
+              <a
+                href="https://x.com/fluxi_ar"
+                target="_blank"
+                rel="noopener"
+                class="social-pill"
+              >
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
+                </svg>
+                @fluxi_ar
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <form
+              class="contact-form"
+              id="contactForm"
+              onsubmit="handleSubmit(event)"
+            >
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nombre">Nombre</label>
+                  <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Juan García"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="juan@empresa.com"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="empresa">Empresa / Rubro</label>
+                <input
+                  type="text"
+                  id="empresa"
+                  name="empresa"
+                  placeholder="Mi empresa — Comercio / Servicios / etc."
+                />
+              </div>
+              <div class="form-group">
+                <label for="servicio">¿Qué necesitás automatizar?</label>
+                <select id="servicio" name="servicio">
+                  <option value="" disabled selected>
+                    Seleccioná una opción
+                  </option>
+                  <option>Atención al cliente / Bot de WhatsApp</option>
+                  <option>Gestión de ventas y pedidos</option>
+                  <option>Procesos administrativos</option>
+                  <option>Recursos humanos</option>
+                  <option>Reportes y dashboards</option>
+                  <option>Marketing y comunicación</option>
+                  <option>Otro / No sé por dónde empezar</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="mensaje">Contanos más</label>
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  placeholder="Describí brevemente tu situación actual y qué resultado esperás lograr..."
+                ></textarea>
+              </div>
+              <button type="submit" class="form-submit">
+                Enviar consulta →
+              </button>
+            </form>
+            <div class="form-success" id="formSuccess">
+              ✅ ¡Gracias! Te vamos a responder en menos de 24 hs.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <a href="#" class="footer-logo">
+        <svg viewBox="0 0 190 64" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="22" width="22" height="22" rx="7" fill="#5DCAA5" />
+          <path
+            d="M30 33 Q42 33 42 23 Q42 13 52 13 L57 13"
+            fill="none"
+            stroke="#5DCAA5"
+            stroke-width="4"
+            stroke-linecap="round"
+          />
+          <path
+            d="M30 33 Q42 33 42 43 Q42 51 52 51 L57 51"
+            fill="none"
+            stroke="#9FE1CB"
+            stroke-width="4"
+            stroke-linecap="round"
+          />
+          <circle cx="62" cy="13" r="5.5" fill="#5DCAA5" />
+          <circle cx="62" cy="51" r="5.5" fill="#9FE1CB" />
+          <text
+            x="78"
+            y="40"
+            font-family="Syne,sans-serif"
+            font-size="26"
+            font-weight="700"
+            fill="#9FE1CB"
+          >
+            fluxi
+          </text>
+        </svg>
+        <span class="footer-logo-text">flu<span>xi</span></span>
+      </a>
+      <p>© 2025 Fluxi · Automatización Inteligente · Argentina</p>
+      <ul class="footer-links">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#como">Cómo funciona</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </footer>
+
+    <script>
+      // Reveal on scroll
+      const reveals = document.querySelectorAll(".reveal");
+      const obs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e, i) => {
+            if (e.isIntersecting) {
+              setTimeout(() => e.target.classList.add("visible"), i * 90);
+              obs.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.1 },
+      );
+      reveals.forEach((el) => obs.observe(el));
+
+      // Animate bars when visible
+      const barObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target
+                .querySelectorAll(".bar-fill[data-width]")
+                .forEach((bar) => {
+                  bar.style.width = bar.dataset.width + "%";
+                });
+              barObs.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.3 },
+      );
+      document
+        .querySelectorAll(".why-visual")
+        .forEach((el) => barObs.observe(el));
+
+      // Form submit — Formspree
+      async function handleSubmit(e) {
+        e.preventDefault();
+        const form = document.getElementById("contactForm");
+        const success = document.getElementById("formSuccess");
+        const btn = form.querySelector(".form-submit");
+
+        btn.textContent = "Enviando...";
+        btn.disabled = true;
+
+        try {
+          // ⚠️ Reemplazá XXXXXXXX con tu endpoint de Formspree (ej: xkgbbpvz)
+          const response = await fetch("https://formspree.io/f/mjgdkbvd", {
+            method: "POST",
+            body: new FormData(form),
+            headers: { Accept: "application/json" },
+          });
+
+          if (response.ok) {
+            form.style.display = "none";
+            success.style.display = "block";
+          } else {
+            btn.textContent = "Error al enviar. Intentá de nuevo →";
+            btn.disabled = false;
+          }
+        } catch (err) {
+          btn.textContent = "Error de red. Intentá de nuevo →";
+          btn.disabled = false;
+        }
+      }
+
+      // Hamburger
+      function toggleMenu(btn) {
+        const links = document.querySelector(".nav-links");
+        const open = links.style.display === "flex";
+        links.style.cssText = open
+          ? ""
+          : "display:flex;flex-direction:column;position:fixed;top:72px;left:0;right:0;background:rgba(15,22,18,0.97);backdrop-filter:blur(20px);padding:2rem 5%;gap:1.5rem;border-bottom:1px solid rgba(29,158,117,0.12)";
+      }
+    </script>
+
+    <!-- WHATSAPP FLOAT -->
+    <a
+      href="https://wa.me/5493401418020?text=Hola!%20Quiero%20saber%20más%20sobre%20Fluxi"
+      target="_blank"
+      rel="noopener"
+      class="wa-float"
+      aria-label="Contactar por WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        />
+      </svg>
+      <span>Escribinos por WhatsApp</span>
+    </a>
+  </body>
+</html>
