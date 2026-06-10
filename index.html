@@ -54,7 +54,7 @@
         margin: 0;
         padding: 0;
       }
-
+ 
       :root {
         --bg: #0f1612;
         --bg2: #141f1a;
@@ -77,11 +77,11 @@
         --radius-lg: 20px;
         --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
       }
-
+ 
       html {
         scroll-behavior: smooth;
       }
-
+ 
       body {
         background: var(--bg);
         color: var(--text);
@@ -90,7 +90,7 @@
         line-height: 1.65;
         overflow-x: hidden;
       }
-
+ 
       body::before {
         content: "";
         position: fixed;
@@ -100,7 +100,7 @@
         z-index: 0;
         opacity: 0.5;
       }
-
+ 
       /* NAV */
       nav {
         position: fixed;
@@ -116,7 +116,7 @@
         backdrop-filter: blur(20px);
         border-bottom: 1px solid var(--border);
       }
-
+ 
       .nav-logo {
         display: flex;
         align-items: center;
@@ -137,7 +137,7 @@
       .nav-logo-text span {
         color: var(--teal-light);
       }
-
+ 
       .nav-links {
         display: flex;
         align-items: center;
@@ -155,7 +155,7 @@
       .nav-links a:hover {
         color: var(--white);
       }
-
+ 
       .nav-cta {
         background: var(--teal);
         color: #031a10 !important;
@@ -172,7 +172,7 @@
         color: #031a10 !important;
         transform: translateY(-1px);
       }
-
+ 
       .hamburger {
         display: none;
         flex-direction: column;
@@ -190,7 +190,7 @@
         border-radius: 2px;
         transition: var(--transition);
       }
-
+ 
       /* HERO */
       .hero {
         position: relative;
@@ -204,7 +204,7 @@
         text-align: center;
         overflow: hidden;
       }
-
+ 
       .hero-glow {
         position: absolute;
         top: 20%;
@@ -220,7 +220,7 @@
         pointer-events: none;
         z-index: 0;
       }
-
+ 
       .hero-grid {
         position: absolute;
         inset: 0;
@@ -236,7 +236,7 @@
         pointer-events: none;
         z-index: 0;
       }
-
+ 
       .hero-content {
         position: relative;
         z-index: 1;
@@ -244,7 +244,7 @@
         width: 100%;
         animation: fadeUp 0.9s ease both;
       }
-
+ 
       @keyframes fadeUp {
         from {
           opacity: 0;
@@ -255,7 +255,7 @@
           transform: translateY(0);
         }
       }
-
+ 
       .hero-badge {
         display: inline-flex;
         align-items: center;
@@ -289,7 +289,7 @@
           transform: scale(0.8);
         }
       }
-
+ 
       .hero h1 {
         font-family: var(--font-display);
         font-size: clamp(40px, 6.5vw, 76px);
@@ -303,7 +303,7 @@
         font-style: normal;
         color: var(--teal-light);
       }
-
+ 
       .hero p {
         font-size: clamp(16px, 2vw, 19px);
         font-weight: 300;
@@ -312,14 +312,14 @@
         margin: 0 auto 2.5rem;
         line-height: 1.7;
       }
-
+ 
       .hero-actions {
         display: flex;
         gap: 12px;
         justify-content: center;
         flex-wrap: wrap;
       }
-
+ 
       .btn-primary {
         background: var(--teal);
         color: #031a10;
@@ -342,7 +342,7 @@
         transform: translateY(-2px);
         box-shadow: 0 8px 28px rgba(29, 158, 117, 0.3);
       }
-
+ 
       .btn-ghost {
         background: transparent;
         color: var(--text-muted);
@@ -365,7 +365,7 @@
         color: var(--teal-light);
         transform: translateY(-2px);
       }
-
+ 
       /* FLOW VISUAL */
       .hero-visual {
         margin-top: 5rem;
@@ -373,7 +373,7 @@
         z-index: 1;
         animation: fadeUp 0.9s 0.3s ease both;
       }
-
+ 
       .flow-card {
         background: var(--surface);
         border: 1px solid var(--border);
@@ -387,7 +387,7 @@
         max-width: 860px;
         margin: 0 auto;
       }
-
+ 
       .flow-step {
         display: flex;
         flex-direction: column;
@@ -413,7 +413,7 @@
         color: var(--text-muted);
         text-align: center;
       }
-
+ 
       .flow-arrow {
         flex: 0 0 auto;
         padding: 0 6px;
@@ -422,7 +422,7 @@
       .flow-arrow svg {
         display: block;
       }
-
+ 
       /* LOGOS BAND */
       .logos-band {
         padding: 24px 5%;
@@ -452,20 +452,20 @@
         color: var(--text-dim);
         letter-spacing: -0.02em;
       }
-
+ 
       /* CONTAINER */
       .container {
         max-width: 1140px;
         margin: 0 auto;
         padding: 0 5%;
       }
-
+ 
       /* DIVIDER */
       .divider {
         border: none;
         border-top: 1px solid var(--border);
       }
-
+ 
       /* SECTION LABELS */
       .section-label {
         font-size: 0.72rem;
@@ -484,12 +484,12 @@
         letter-spacing: -0.02em;
         margin-bottom: 1rem;
       }
-
+ 
       /* SERVICES */
       #servicios {
         padding: 6rem 0;
       }
-
+ 
       .services-intro {
         max-width: 600px;
         margin-bottom: 4rem;
@@ -499,7 +499,7 @@
         font-weight: 300;
         line-height: 1.7;
       }
-
+ 
       .services-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -509,7 +509,7 @@
         border-radius: var(--radius-lg);
         overflow: hidden;
       }
-
+ 
       .service-card {
         background: var(--bg2);
         padding: 2.5rem 2rem;
@@ -519,7 +519,7 @@
       .service-card:hover {
         background: var(--bg3);
       }
-
+ 
       .service-icon {
         width: 48px;
         height: 48px;
@@ -536,7 +536,7 @@
       .service-card:hover .service-icon {
         border-color: var(--border-hover);
       }
-
+ 
       .service-card h3 {
         font-family: var(--font-display);
         font-size: 1.05rem;
@@ -550,7 +550,7 @@
         font-weight: 300;
         line-height: 1.65;
       }
-
+ 
       .service-tag {
         display: inline-block;
         margin-top: 1rem;
@@ -563,12 +563,12 @@
         padding: 3px 10px;
         border-radius: 100px;
       }
-
+ 
       /* HOW IT WORKS */
       #como {
         padding: 6rem 0;
       }
-
+ 
       .steps-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -579,7 +579,7 @@
         overflow: hidden;
         margin-top: 3rem;
       }
-
+ 
       .step-item {
         background: var(--bg2);
         padding: 2.5rem 2rem;
@@ -588,7 +588,7 @@
       .step-item:hover {
         background: var(--bg3);
       }
-
+ 
       .step-num {
         font-family: var(--font-display);
         font-size: 0.72rem;
@@ -611,19 +611,19 @@
         font-weight: 300;
         line-height: 1.6;
       }
-
+ 
       /* WHY */
       #por-que {
         padding: 6rem 0;
       }
-
+ 
       .why-grid {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 5rem;
         align-items: start;
       }
-
+ 
       .why-list {
         list-style: none;
         margin-top: 2rem;
@@ -647,7 +647,7 @@
         border-color: var(--border-hover);
         background: var(--bg3);
       }
-
+ 
       .why-item-icon {
         width: 36px;
         height: 36px;
@@ -671,7 +671,7 @@
         font-weight: 300;
         line-height: 1.5;
       }
-
+ 
       .why-visual {
         padding-top: 0.5rem;
       }
@@ -682,7 +682,7 @@
         color: var(--white);
         margin-bottom: 1.5rem;
       }
-
+ 
       .bar-label {
         font-size: 0.78rem;
         color: var(--text-muted);
@@ -717,7 +717,7 @@
       .bar-pct.bad {
         color: var(--text-dim);
       }
-
+ 
       .bar-legend {
         display: flex;
         gap: 1.5rem;
@@ -739,26 +739,26 @@
       .dot-gray {
         background: var(--text-dim);
       }
-
+ 
       /* CONTACT */
       #contacto {
         padding: 6rem 0;
       }
-
+ 
       .contact-grid {
         display: grid;
         grid-template-columns: 1fr 1.2fr;
         gap: 5rem;
         align-items: start;
       }
-
+ 
       .contact-links {
         display: flex;
         flex-direction: column;
         gap: 0.75rem;
         margin-top: 2rem;
       }
-
+ 
       .contact-link {
         display: flex;
         align-items: center;
@@ -779,7 +779,7 @@
         background: var(--bg3);
         transform: translateX(4px);
       }
-
+ 
       .contact-link-icon {
         width: 40px;
         height: 40px;
@@ -807,7 +807,7 @@
         color: var(--text);
         font-weight: 400;
       }
-
+ 
       .social-links {
         display: flex;
         gap: 10px;
@@ -841,20 +841,20 @@
         fill: currentColor;
         flex-shrink: 0;
       }
-
+ 
       /* FORM */
       .contact-form {
         display: flex;
         flex-direction: column;
         gap: 1rem;
       }
-
+ 
       .form-row {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 1rem;
       }
-
+ 
       .form-group {
         display: flex;
         flex-direction: column;
@@ -866,7 +866,7 @@
         font-weight: 500;
         letter-spacing: 0.04em;
       }
-
+ 
       .form-group input,
       .form-group select,
       .form-group textarea {
@@ -900,7 +900,7 @@
         resize: vertical;
         min-height: 110px;
       }
-
+ 
       .form-submit {
         background: var(--teal);
         color: #031a10;
@@ -922,7 +922,7 @@
         transform: translateY(-2px);
         box-shadow: 0 8px 28px rgba(29, 158, 117, 0.3);
       }
-
+ 
       .form-success {
         display: none;
         background: var(--teal-glow);
@@ -933,7 +933,7 @@
         font-size: 0.95rem;
         font-weight: 400;
       }
-
+ 
       /* FOOTER */
       footer {
         background: var(--bg2);
@@ -945,7 +945,7 @@
         flex-wrap: wrap;
         gap: 1.5rem;
       }
-
+ 
       .footer-logo {
         display: flex;
         align-items: center;
@@ -964,12 +964,12 @@
       .footer-logo-text span {
         color: var(--teal-light);
       }
-
+ 
       footer p {
         font-size: 0.8rem;
         color: var(--text-dim);
       }
-
+ 
       .footer-links {
         display: flex;
         gap: 1.5rem;
@@ -985,7 +985,7 @@
       .footer-links a:hover {
         color: var(--teal-light);
       }
-
+ 
       /* REVEAL */
       .reveal {
         opacity: 0;
@@ -998,7 +998,7 @@
         opacity: 1;
         transform: translateY(0);
       }
-
+ 
       /* MOBILE */
       @media (max-width: 768px) {
         /* Nav */
@@ -1008,7 +1008,7 @@
         .hamburger {
           display: flex;
         }
-
+ 
         /* Hero — stack vertically, cap font sizes */
         .hero {
           flex-direction: column;
@@ -1043,7 +1043,7 @@
           max-width: 280px;
           text-align: center;
         }
-
+ 
         /* Flow card — 2×2 grid on mobile */
         .hero-visual {
           margin-top: 3rem;
@@ -1062,7 +1062,7 @@
           min-width: 0;
           flex: none;
         }
-
+ 
         /* Sections */
         #servicios,
         #como,
@@ -1087,7 +1087,7 @@
         .form-row {
           grid-template-columns: 1fr;
         }
-
+ 
         /* Logos band */
         .logos-row {
           gap: 20px;
@@ -1095,7 +1095,7 @@
         .logo-chip {
           font-size: 12px;
         }
-
+ 
         /* Footer */
         footer {
           flex-direction: column;
@@ -1106,7 +1106,7 @@
           gap: 1rem;
         }
       }
-
+ 
       @media (max-width: 420px) {
         .hero h1 {
           font-size: 30px;
@@ -1125,7 +1125,7 @@
           font-size: 11px;
         }
       }
-
+ 
       /* WHATSAPP FLOAT */
       .wa-float {
         position: fixed;
@@ -1169,7 +1169,7 @@
           display: none;
         }
       }
-
+ 
       /* USE CASES */
       #casos {
         padding: 6rem 0;
@@ -1287,7 +1287,7 @@
         <span></span><span></span><span></span>
       </button>
     </nav>
-
+ 
     <!-- HERO -->
     <section class="hero">
       <div class="hero-glow"></div>
@@ -1307,7 +1307,7 @@
           <a href="#servicios" class="btn-ghost">Ver qué automatizamos</a>
         </div>
       </div>
-
+ 
       <div class="hero-visual">
         <div class="flow-card">
           <div class="flow-step">
@@ -1362,7 +1362,7 @@
         </div>
       </div>
     </section>
-
+ 
     <!-- INTEGRATIONS BAND -->
     <div class="logos-band">
       <p>Se integra con las herramientas que ya usás</p>
@@ -1376,7 +1376,7 @@
         <span class="logo-chip">Notion</span>
       </div>
     </div>
-
+ 
     <!-- USE CASES -->
     <section id="casos">
       <div class="container">
@@ -1459,9 +1459,9 @@
         </div>
       </div>
     </section>
-
+ 
     <hr class="divider" />
-
+ 
     <!-- SERVICES -->
     <section id="servicios">
       <div class="container">
@@ -1536,9 +1536,9 @@
         </div>
       </div>
     </section>
-
+ 
     <hr class="divider" />
-
+ 
     <!-- HOW IT WORKS -->
     <section id="como">
       <div class="container">
@@ -1584,9 +1584,9 @@
         </div>
       </div>
     </section>
-
+ 
     <hr class="divider" />
-
+ 
     <!-- WHY FLUXI -->
     <section id="por-que">
       <div class="container">
@@ -1639,18 +1639,18 @@
               </li>
             </ul>
           </div>
-
+ 
           <div class="why-visual reveal">
             <p class="why-visual-title">
               Productividad: con vs. sin automatización
             </p>
-
+ 
             <p class="bar-label">Tiempo operativo recuperado — Con Fluxi</p>
             <div class="bar-wrap">
               <div class="bar-fill teal" data-width="85"></div>
             </div>
             <p class="bar-pct good">+85%</p>
-
+ 
             <p class="bar-label" style="margin-top: 1.25rem">
               Tiempo operativo recuperado — Sin automatización
             </p>
@@ -1658,7 +1658,7 @@
               <div class="bar-fill dim" data-width="18"></div>
             </div>
             <p class="bar-pct bad">base</p>
-
+ 
             <p class="bar-label" style="margin-top: 1.5rem">
               Errores operativos — Con Fluxi
             </p>
@@ -1666,7 +1666,7 @@
               <div class="bar-fill teal" data-width="15"></div>
             </div>
             <p class="bar-pct good">−60%</p>
-
+ 
             <p class="bar-label" style="margin-top: 1.25rem">
               Errores operativos — Proceso manual
             </p>
@@ -1674,7 +1674,7 @@
               <div class="bar-fill dim" data-width="72"></div>
             </div>
             <p class="bar-pct bad">base</p>
-
+ 
             <div class="bar-legend">
               <span><em class="dot-teal"></em>Con Fluxi</span>
               <span><em class="dot-gray"></em>Sin automatización</span>
@@ -1683,9 +1683,9 @@
         </div>
       </div>
     </section>
-
+ 
     <hr class="divider" />
-
+ 
     <!-- CONTACT -->
     <section id="contacto">
       <div class="container">
@@ -1706,7 +1706,7 @@
                 respondemos en menos de 24 horas con una propuesta concreta.
               </p>
             </div>
-
+ 
             <div class="contact-links reveal">
               <a
                 href="mailto:fluxi.automatization@gmail.com"
@@ -1733,7 +1733,7 @@
                 <span style="color: var(--text-dim); font-size: 0.8rem">→</span>
               </a>
             </div>
-
+ 
             <div class="social-links reveal" style="margin-top: 1.5rem">
               <!-- Instagram -->
               <a
@@ -1779,7 +1779,7 @@
               </a>
             </div>
           </div>
-
+ 
           <div class="reveal">
             <form
               class="contact-form"
@@ -1851,7 +1851,7 @@
         </div>
       </div>
     </section>
-
+ 
     <!-- FOOTER -->
     <footer>
       <a href="#" class="footer-logo">
@@ -1891,9 +1891,10 @@
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#como">Cómo funciona</a></li>
         <li><a href="#contacto">Contacto</a></li>
+        <li><a href="/privacidad.html">Política de privacidad</a></li>
       </ul>
     </footer>
-
+ 
     <script>
       // Reveal on scroll
       const reveals = document.querySelectorAll(".reveal");
@@ -1909,7 +1910,7 @@
         { threshold: 0.1 },
       );
       reveals.forEach((el) => obs.observe(el));
-
+ 
       // Animate bars when visible
       const barObs = new IntersectionObserver(
         (entries) => {
@@ -1929,17 +1930,17 @@
       document
         .querySelectorAll(".why-visual")
         .forEach((el) => barObs.observe(el));
-
+ 
       // Form submit — Formspree
       async function handleSubmit(e) {
         e.preventDefault();
         const form = document.getElementById("contactForm");
         const success = document.getElementById("formSuccess");
         const btn = form.querySelector(".form-submit");
-
+ 
         btn.textContent = "Enviando...";
         btn.disabled = true;
-
+ 
         try {
           // ⚠️ Reemplazá XXXXXXXX con tu endpoint de Formspree (ej: xkgbbpvz)
           const response = await fetch("https://formspree.io/f/mjgdkbvd", {
@@ -1947,7 +1948,7 @@
             body: new FormData(form),
             headers: { Accept: "application/json" },
           });
-
+ 
           if (response.ok) {
             form.style.display = "none";
             success.style.display = "block";
@@ -1960,7 +1961,7 @@
           btn.disabled = false;
         }
       }
-
+ 
       // Hamburger
       function toggleMenu(btn) {
         const links = document.querySelector(".nav-links");
@@ -1970,7 +1971,7 @@
           : "display:flex;flex-direction:column;position:fixed;top:72px;left:0;right:0;background:rgba(15,22,18,0.97);backdrop-filter:blur(20px);padding:2rem 5%;gap:1.5rem;border-bottom:1px solid rgba(29,158,117,0.12)";
       }
     </script>
-
+ 
     <!-- WHATSAPP FLOAT -->
     <a
       href="https://wa.me/5493401418020?text=Hola!%20Quiero%20saber%20más%20sobre%20Fluxi"
